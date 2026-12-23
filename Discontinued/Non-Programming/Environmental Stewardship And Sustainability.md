@@ -27,5 +27,5 @@ Some suggestions:
 [CBC News: e-Waste Dumping Ground](http://www.cbc.ca/player/play/1305152453/)
 Learn about a dangerous underground e-waste recycling industry in China, and how some Canadian companies are illegally sending our obsolete electronics to China for disposal.
 
-[Story of Stuff Project](http://www.storyofstuff.org/)
+[Story of Stuff Project](https://www.storyofstuff.org/movies/story-of-stuff/)
 View a fast-paced, fact-filled video clip that deals with environmental and social issues.

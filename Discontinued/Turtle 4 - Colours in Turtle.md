@@ -65,7 +65,7 @@ done()
 
 ![](../Images/Turtle_Screen_Colour.png)
 
-Turtle also recognizes [most of these colour names](https://www.tcl.tk/man/tcl/TkCmd/colors.html). To use any of them, we just write the name as a string.
+Turtle also recognizes [most of these colour names](https://www.tcl-lang.org/man/tcl/TkCmd/colors.html). To use any of them, we just write the name as a string.
 
 ```python
 # importing the turtle module

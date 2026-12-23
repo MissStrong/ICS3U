@@ -16,9 +16,9 @@ In a work environment, the target audience would be our coworkers who would pote
 
 Good comments don't point out obvious things, like this:
 
-![](https://raw.githubusercontent.com/MissStrong/ICS3UE_Semester_2_2020-2021/main/Images/Stop_Sign.jpg)
+![](../Images/Stop_Sign.jpg)
 
-![](https://raw.githubusercontent.com/MissStrong/ICS3UE_Semester_2_2020-2021/main/Images/Cat.jpg)
+![](../Images/Cat.jpg)
 
 The images above are similar to the code below.
 
