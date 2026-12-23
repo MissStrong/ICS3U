@@ -18,7 +18,7 @@ Good comments don't point out obvious things, like this:
 
 ![](../Images/Stop_Sign.jpg)
 
-![](../Images/Cat.jpg)
+![](../Images/Cat.webp)
 
 The images above are similar to the code below.
 
