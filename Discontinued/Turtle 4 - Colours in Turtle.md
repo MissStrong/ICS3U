@@ -63,7 +63,7 @@ bgcolor(GREEN)
 done()
 ```
 
-![](../Images/Turtle_Screen_Colour.png)
+![](../Images/Lessons/turtle_screen_colour.png)
 
 Turtle also recognizes [most of these colour names](https://www.tcl-lang.org/man/tcl/TkCmd/colors.html). To use any of them, we just write the name as a string.
 
@@ -87,7 +87,7 @@ bgcolor("green1")
 done()
 ```
 
-![](../Images/Turtle_Screen_Colour.png)
+![](../Images/Lessons/turtle_screen_colour.png)
 
 To change the colour of the trail, we can use `pencolor()`.
 
@@ -112,7 +112,7 @@ circle(40)
 done()
 ```
 
-![](../Images/Turtle_Colour_1.png)
+![](../Images/Lessons/turtle_colour_1.png)
 
 To change the colour of the fill, we can use `fillcolor()`.
 
@@ -140,7 +140,7 @@ end_fill()
 done()
 ```
 
-![](../Images/Turtle_Colour_2.png)
+![](../Images/Lessons/turtle_colour_2.png)
 
 To change the trail colour and fill colour at the same time, we can use `color()`. If we just give one colour it will be for both, but if we give two colours the first colour will be for the trail and the second colour will be for the fill.
 
@@ -179,7 +179,7 @@ end_fill()
 done()
 ```
 
-![](../Images/Turtle_Colour_3.png)
+![](../Images/Lessons/turtle_colour_3.png)
 
 ### Modifications for CodeHS
 

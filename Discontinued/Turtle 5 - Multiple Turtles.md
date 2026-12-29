@@ -38,7 +38,7 @@ arthur.circle(30)
 done()
 ```
 
-![](../Images/Turtle_Multiple_Turtles.png)
+![](../Images/Lessons/turtle_multiple_turtles.png)
 
 We can only have one turtle moving at a time. In the example above, Nancy goes first then Arthur goes afterwards.
 

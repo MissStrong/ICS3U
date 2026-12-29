@@ -20,7 +20,7 @@ done()
 
 Here is the result of this program.
 
-![](../Images/Turtle_Basics_1.png)
+![](../Images/Lessons/turtle_basics_1.png)
 
 By default, the window is quite small. We can change the dimensions of the window using `setup()` and the title using `title()`. We can also put a turtle on the screen using the `Turtle()` constructor.
 
@@ -39,7 +39,7 @@ Turtle()
 done()
 ```
 
-![](../Images/Turtle_Title.png)
+![](../Images/Lessons/turtle_title.png)
 
 Sometimes we see horizontal and vertical scrollbars. This is because our window size isn't strictly less than the default canvas size. We can remove the scrollbars by redefining the default canvas width and height in a dictionary called `_CFG` (short for *configuration*) to be really small. 
 
@@ -63,7 +63,7 @@ Turtle()
 done()
 ```
 
-![](../Images/Turtle_No_Scrollbars.png)
+![](../Images/Lessons/turtle_no_scrollbars.png)
 
 Our turtle is represented by an arrow by default. We can change that using the `shape()` function. The options are: `"arrow"`, `"turtle"`, `"circle"`, `"square"`, `"triangle"`, `"classic"`. We can also change its size using `turtlesize()` which takes three parameters: the width, height, and border thickness in pixels. When we call any of these functions, we no longer have to write the `Turtle()` constructor to create the turtle.
 
@@ -88,7 +88,7 @@ turtlesize(2, 2, 1)
 done()
 ```
 
-![](../Images/Turtle_Shape.png)
+![](../Images/Lessons/turtle_shape.png)
 
 ### Official Documentation
 

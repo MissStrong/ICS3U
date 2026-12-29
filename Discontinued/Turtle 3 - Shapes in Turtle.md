@@ -51,7 +51,7 @@ hideturtle()
 done()
 ```
 
-![](../Images/Turtle_Shapes_1.png)
+![](../Images/Lessons/turtle_shapes_1.png)
 
 If we want to draw a circle, we can use the `circle()` function and pass the radius.
 
@@ -81,7 +81,7 @@ hideturtle()
 done()
 ```
 
-![](../Images/Turtle_Shapes_2.png)
+![](../Images/Lessons/turtle_shapes_2.png)
 
 By default, the turtle goes counterclockwise to draw the circle. If we want to make it go clockwise instead, we can make the radius negative.
 
@@ -111,7 +111,7 @@ hideturtle()
 done()
 ```
 
-![](../Images/Turtle_Shapes_3.png)
+![](../Images/Lessons/turtle_shapes_3.png)
 
 We can fill in a shape using `begin_fill()` and `end_fill()`. This will fill in any closed shapes created between these two function calls.
 
@@ -143,7 +143,7 @@ hideturtle()
 done()
 ```
 
-![](../Images/Turtle_Shapes_4.png)
+![](../Images/Lessons/turtle_shapes_4.png)
 
 ### Modifications for CodeHS
 

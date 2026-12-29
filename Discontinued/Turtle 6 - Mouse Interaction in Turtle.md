@@ -41,7 +41,7 @@ hideturtle()
 done()
 ```
 
-![](../Images/Turtle_Mouse.png)
+![](../Images/Lessons/turtle_mouse.png)
 
 The `onrelease()` function is just like `onclick()` except it calls the function when we let go of a mouse button.
 
@@ -77,7 +77,7 @@ nancy.onrelease(spin)
 done()
 ```
 
-![](../Images/Turtle_Mouse.png)
+![](../Images/Lessons/turtle_mouse.png)
 
 For both `onclick()` and `onrelease()`, we could pass a second argument indicating the mouse button. `1` is left click, `2` is middle click, and `3` is right click.
 
