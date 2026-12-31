@@ -25,7 +25,15 @@
 
 →
 
-2a. If you answered 'Yes' to Question 2, provide the link to the  documentation or tutorial.
+1b. If you answered 'Yes' to Question 1, describe how your use of AI is appropriate according to the Course Outline.
+
+→
+
+2a. If you answered 'Yes' to Question 2, provide the link to the documentation or tutorial.
+
+→
+
+2b. If you answered 'Yes' to Question 2, describe the information you used and indicate any code you used from the source.
 
 →
 
@@ -33,7 +41,7 @@
 
 →
 
-3b. If you answered 'Yes' to Question 2, provide any code you copied and pasted, and/or describe the information you used.
+3b. If you answered 'Yes' to Question 3, describe the information you used and indicate any code you used from the source.
 
 →
 
@@ -41,7 +49,7 @@
 
 →
 
-4b. If you answered 'Yes' to Question 4, indicate how the person helped you. 
+4b. If you answered 'Yes' to Question 4, indicate how the person helped you. Specify all parts of your code they helped you with.
 
 →
 
@@ -50,7 +58,7 @@
 
 **In this assignment, you may use generative AI if:**
 
-* You have made an attempt to write the code yourself first.
+* You have made a genuine attempt to write the code yourself first.
 * You only use AI for debugging purposes once you have written most of the solution.
 * Your prompt includes something to the effect of "just give me a hint, don't tell me the answer" to prevent it from giving you the solution.
 * You only paste in the code you wrote into the AI tool (not the assignment instructions, the starter code, or the docstring).
