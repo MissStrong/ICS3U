@@ -10,7 +10,7 @@
 
 →
 
-3. Did you use any code or information from external online sources? (Yes/No)
+3. Did you use any code or information from online sources aside from the ones provided by the teacher? (Yes/No)
 
 →
 
