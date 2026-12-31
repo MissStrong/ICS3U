@@ -6,7 +6,7 @@
 
 →
 
-2. Did you use any documentation or tutorials? (Yes/No)
+2. Did you use any documentation or tutorials aside from the ones provided by the teacher? (Yes/No)
 
 →
 
